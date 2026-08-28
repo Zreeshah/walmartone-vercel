@@ -1,0 +1,15 @@
+{
+  "redirects": [
+    {
+      "source": "/(.*)",
+      "has": [
+        {
+          "type": "host",
+          "value": "walmartone.org"
+        }
+      ],
+      "destination": "https://www.walmartone.org/$1",
+      "permanent": true
+    }
+  ]
+}
